@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="4eccd699-6fdf-4ab7-a4d1-bd2466b50d4b" />
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" Id="27db0054-9910-4916-b56c-7844104ef8dd" />
+  <Project Path="ConsoleApp3/ConsoleApp3.csproj" Id="de67287c-8593-46dd-854a-4e18f3e35b30" />
+  <Project Path="WebApplication2/WebApplication2.csproj" Id="8e6acef4-9b46-4738-b604-91849882197a" />
+  <Project Path="WebExer/WebExer.csproj" Id="c7da512a-8725-4eb2-885a-853ae19224f5" />
+  <Project Path="Web_APi/Web_APi.csproj" Id="59b50a50-158b-41db-a067-add1b814cf65" />
+  <Project Path="WiproWeb/WiproWeb.csproj" Id="7412c46f-2cd5-4637-bb38-1568b1268c9c" />
+</Solution>

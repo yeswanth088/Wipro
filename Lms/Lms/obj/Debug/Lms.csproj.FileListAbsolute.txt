@@ -1,0 +1,7 @@
+C:\Users\yeswa\source\repos\Lms\Lms\bin\Debug\Lms.exe.config
+C:\Users\yeswa\source\repos\Lms\Lms\bin\Debug\Lms.exe
+C:\Users\yeswa\source\repos\Lms\Lms\bin\Debug\Lms.pdb
+C:\Users\yeswa\source\repos\Lms\Lms\obj\Debug\Lms.csproj.AssemblyReference.cache
+C:\Users\yeswa\source\repos\Lms\Lms\obj\Debug\Lms.csproj.CoreCompileInputs.cache
+C:\Users\yeswa\source\repos\Lms\Lms\obj\Debug\Lms.exe
+C:\Users\yeswa\source\repos\Lms\Lms\obj\Debug\Lms.pdb

@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yeswa\\source\\repos\\Day12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\printablereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\printablereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|c:\\users\\yeswa\\source\\repos\\day12\\day12\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126F1988-7D13-4AAC-A77C-5185B9EDE260}|Day12\\Day12.csproj|solutionrelative:day12\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Logger.cs",
+              "RelativeDocumentMoniker": "Day12\\Logger.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Logger.cs*",
+              "RelativeToolTip": "Day12\\Logger.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:11:33.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportService.cs",
+              "RelativeDocumentMoniker": "Day12\\ReportService.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportService.cs*",
+              "RelativeToolTip": "Day12\\ReportService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:09:48.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PrintableReport.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\PrintableReport.cs",
+              "RelativeDocumentMoniker": "Day12\\PrintableReport.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\PrintableReport.cs*",
+              "RelativeToolTip": "Day12\\PrintableReport.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:09:12.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Day12\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\IPrintable.cs*",
+              "RelativeToolTip": "Day12\\IPrintable.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:08:17.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalesReport.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\SalesReport.cs",
+              "RelativeDocumentMoniker": "Day12\\SalesReport.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\SalesReport.cs*",
+              "RelativeToolTip": "Day12\\SalesReport.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:07:42.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Report.cs",
+              "RelativeDocumentMoniker": "Day12\\Report.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Report.cs*",
+              "RelativeToolTip": "Day12\\Report.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:07:16.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Program.cs",
+              "RelativeDocumentMoniker": "Day12\\Program.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\Program.cs*",
+              "RelativeToolTip": "Day12\\Program.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:01:51.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExcelFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ExcelFormatter.cs",
+              "RelativeDocumentMoniker": "Day12\\ExcelFormatter.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ExcelFormatter.cs*",
+              "RelativeToolTip": "Day12\\ExcelFormatter.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:06:52.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PdfFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\PdfFormatter.cs",
+              "RelativeDocumentMoniker": "Day12\\PdfFormatter.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\PdfFormatter.cs*",
+              "RelativeToolTip": "Day12\\PdfFormatter.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:06:12.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "Day12\\IReportFormatter.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\IReportFormatter.cs*",
+              "RelativeToolTip": "Day12\\IReportFormatter.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:03:57.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportSaver.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportSaver.cs",
+              "RelativeDocumentMoniker": "Day12\\ReportSaver.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportSaver.cs*",
+              "RelativeToolTip": "Day12\\ReportSaver.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:03:14.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "Day12\\ReportGenerator.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Day12\\Day12\\ReportGenerator.cs*",
+              "RelativeToolTip": "Day12\\ReportGenerator.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:02:47.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

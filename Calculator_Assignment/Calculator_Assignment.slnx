@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Calculator_Assignment/Calculator_Assignment.csproj" />
+  <Project Path="CAlc_test/CAlc_test.csproj" />
+</Solution>

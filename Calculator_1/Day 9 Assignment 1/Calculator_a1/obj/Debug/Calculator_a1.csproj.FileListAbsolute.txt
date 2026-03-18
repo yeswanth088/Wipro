@@ -1,0 +1,7 @@
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\bin\Debug\Calculator_a1.exe.config
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\bin\Debug\Calculator_a1.exe
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\bin\Debug\Calculator_a1.pdb
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\obj\Debug\Calculator_a1.csproj.AssemblyReference.cache
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\obj\Debug\Calculator_a1.csproj.CoreCompileInputs.cache
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\obj\Debug\Calculator_a1.exe
+C:\Users\yeswa\source\repos\Calculator_1\Calculator_a1\obj\Debug\Calculator_a1.pdb

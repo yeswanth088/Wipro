@@ -1,0 +1,9 @@
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.csproj.AssemblyReference.cache
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.csproj.SuggestedBindingRedirects.cache
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.dll.config
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.gentestingplatformentrypointinputcache.cache
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.genautoregisteredextensionsinputcache.cache
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.AssemblyInfoInputs.cache
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.AssemblyInfo.cs
+C:\Users\yeswa\source\repos\Calculator_Assignment\CAlc_test\obj\Debug\net48\CAlc_test.csproj.CoreCompileInputs.cache

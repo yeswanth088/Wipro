@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yeswa\\source\\repos\\Lms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C1BDF0B-EC21-407C-B9B4-E104F9FA1516}|Test\\Test.csproj|c:\\users\\yeswa\\source\\repos\\lms\\test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C1BDF0B-EC21-407C-B9B4-E104F9FA1516}|Test\\Test.csproj|solutionrelative:test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|c:\\users\\yeswa\\source\\repos\\lms\\lms\\lib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|solutionrelative:lms\\lib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|c:\\users\\yeswa\\source\\repos\\lms\\lms\\borrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|solutionrelative:lms\\borrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|c:\\users\\yeswa\\source\\repos\\lms\\lms\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|solutionrelative:lms\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|c:\\users\\yeswa\\source\\repos\\lms\\lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A47CB3D4-0874-4298-9B15-C99781CE7AA7}|Lms\\Lms.csproj|solutionrelative:lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Lms\\Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Lms\\Test\\UnitTest1.cs",
+              "RelativeToolTip": "Test\\UnitTest1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:42:42.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lib.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Lib.cs",
+              "RelativeDocumentMoniker": "Lms\\Lib.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Lib.cs",
+              "RelativeToolTip": "Lms\\Lib.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:39:54.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Borrower.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Borrower.cs",
+              "RelativeDocumentMoniker": "Lms\\Borrower.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Borrower.cs",
+              "RelativeToolTip": "Lms\\Borrower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:38:15.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Book.cs",
+              "RelativeDocumentMoniker": "Lms\\Book.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Book.cs",
+              "RelativeToolTip": "Lms\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:37:00.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Program.cs",
+              "RelativeDocumentMoniker": "Lms\\Program.cs",
+              "ToolTip": "C:\\Users\\yeswa\\source\\repos\\Lms\\Lms\\Program.cs",
+              "RelativeToolTip": "Lms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:36:38.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
